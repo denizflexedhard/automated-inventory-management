@@ -72,5 +72,3 @@ Upload your project to GitHub.
 Import the project via Vercel.
 
 Don't forget to add your Vercel URL as the "Site URL" in the Supabase Authentication -> URL Configuration section.
-
-Note: This project was developed by a MIS student using AI-assisted "vibe coding" principles. 🚗💨
